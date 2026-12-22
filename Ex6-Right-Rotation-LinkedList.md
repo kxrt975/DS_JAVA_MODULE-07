@@ -1,5 +1,5 @@
 # Ex6 Right Rotation LinkedList
-## DATE:22-11-2026
+## DATE:22-12-2026
 ## AIM:
 To write a Java  program to:
 Create a singly linked list.
